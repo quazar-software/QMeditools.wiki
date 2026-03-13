@@ -3,7 +3,7 @@
 QMediTools is the new Quazar DICOM-Toolbox. The library supports DICOM-File reading and writing through the old COM-Servers now consolidated in QMTDicom.
 But the library also contains the QDICNET (exe) to support DICOM-SCU and DICOM-SCP functionality.
 
-[Documentation](https://www.q.local/qmeditools/html/index.html)
+[Documentation (VPN Access required)](https://www.q.local/qmeditools/html/index.html)
 
 ### Dependencies
 
@@ -15,7 +15,7 @@ The "Quazar.Cpp.[Platform].user"-Props-File is needed to build the library outpu
 
 *Quazar-Dll's:* QMTCore, QMTMedia, QMTDicom, QMTWMF (optional), QJpegNAPI.
 
-*Third party DLL's:* openjp2.dll (Open JPEG), turbojpeg.dll (Turbo JPEG)
+*(optional) Third party DLL's:* openjp2.dll (Open JPEG), turbojpeg.dll (Turbo JPEG)
 
 ### Platform 
 
